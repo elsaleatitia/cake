@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Réservation</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="booking-container">
+
+        <h1>Réserver un gâteau</h1>
+
+        <form>
+
+            <input type="text" placeholder="Nom complet" required>
+
+            <input type="tel" placeholder="Téléphone" required>
+
+            <input type="email" placeholder="Email" required>
+            <label for="order-date">
+                Date de commande :
+            </label>
+            
+            <input id="order-date" type="date" required>
+            <label for="delivery-date">
+                Date de livraison :
+            </label>
+
+            <input id="delivery-date" type="date" required>
+
+            <textarea id="description" name="description"
+                placeholder="description de votre style de gateaux "></textarea>
+            <button type="submit">
+                Envoyer
+            </button>
+
+        </form>
+
+    </div>
+
+</body>
+
+</html>
